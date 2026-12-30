@@ -36,7 +36,7 @@ Worker de mensageria de estudo, sem consumidores externos. Release: commit numer
 
 ## Convenções
 
-- Segue a skill `java-clean-architecture`: sem comentários, campos do menor para o maior, mensagens
+- Segue a skill `java-mvc-clean-architecture`: sem comentários, campos do menor para o maior, mensagens
   terminando em `!`, imports no padrão do IntelliJ.
 - **Contrato com o produtor:** o `PedidoCriadoEvent` e os nomes em `rabbitmq.pedidos.*` precisam
   ficar iguais aos do RabbitMQProducer. A fila, a exchange e o binding também são declarados com os
